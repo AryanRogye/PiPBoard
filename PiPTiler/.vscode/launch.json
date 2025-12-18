@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:PiPTiler}",
+            "name": "Debug PiPTiler",
+            "program": "${workspaceFolder:PiPTiler}/.build/debug/PiPTiler",
+            "preLaunchTask": "swift: Build Debug PiPTiler"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:PiPTiler}",
+            "name": "Release PiPTiler",
+            "program": "${workspaceFolder:PiPTiler}/.build/release/PiPTiler",
+            "preLaunchTask": "swift: Build Release PiPTiler"
+        }
+    ]
+}
